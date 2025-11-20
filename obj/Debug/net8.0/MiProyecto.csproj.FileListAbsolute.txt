@@ -1,0 +1,14 @@
+/home/bertilio-paulino/MiProyecto/bin/Debug/net8.0/MiProyecto
+/home/bertilio-paulino/MiProyecto/bin/Debug/net8.0/MiProyecto.deps.json
+/home/bertilio-paulino/MiProyecto/bin/Debug/net8.0/MiProyecto.runtimeconfig.json
+/home/bertilio-paulino/MiProyecto/bin/Debug/net8.0/MiProyecto.dll
+/home/bertilio-paulino/MiProyecto/bin/Debug/net8.0/MiProyecto.pdb
+/home/bertilio-paulino/MiProyecto/obj/Debug/net8.0/MiProyecto.GeneratedMSBuildEditorConfig.editorconfig
+/home/bertilio-paulino/MiProyecto/obj/Debug/net8.0/MiProyecto.AssemblyInfoInputs.cache
+/home/bertilio-paulino/MiProyecto/obj/Debug/net8.0/MiProyecto.AssemblyInfo.cs
+/home/bertilio-paulino/MiProyecto/obj/Debug/net8.0/MiProyecto.csproj.CoreCompileInputs.cache
+/home/bertilio-paulino/MiProyecto/obj/Debug/net8.0/MiProyecto.dll
+/home/bertilio-paulino/MiProyecto/obj/Debug/net8.0/refint/MiProyecto.dll
+/home/bertilio-paulino/MiProyecto/obj/Debug/net8.0/MiProyecto.pdb
+/home/bertilio-paulino/MiProyecto/obj/Debug/net8.0/MiProyecto.genruntimeconfig.cache
+/home/bertilio-paulino/MiProyecto/obj/Debug/net8.0/ref/MiProyecto.dll
