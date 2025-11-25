@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Registro de Calificaciones</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 20px; }
+.container { max-width: 900px; margin: auto; }
+input[type=number] { width: 60px; }
+table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+th, td { border: 1px solid #333; padding: 6px; text-align: center; }
+.btn { padding: 8px 12px; cursor: pointer; margin: 5px; }
+.modal { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.6); display: none; justify-content: center; align-items: center; }
+.modal-content { background: white; padding: 20px; width: 600px; }
+</style>
+</head>
+<body>
+<div class="container">
+<h2>Registro Académico</h2>
+<button onclick="openModal()" class="btn">Ingresar Calificaciones</button>
+<button onclick="verReporte()" class="btn">Ver Reporte</button>
+<div id="reporte"></div>
+</div>
+<div id="modal" class="modal">
+<div class="modal-content">
+<h3>Calificaciones por Período</h3>
+<select id="periodoSelect" onchange="cargarPeriodo()">
+<option value="P1">Período 1</option>
+<option value="P2">Período 2</option>
+<option value="P3">Período 3</option>
+<option value="P4">Período 4</option>
+</select>
+<table>
+<thead>
+<tr><th>Competencia</th><th>Nota (0-100)</th></tr>
+</thead>
+<tbody id="tablaNotas"></tbody>
+</table>
+<button onclick="guardarNotas()" class="btn">Guardar</button>
+<button onclick="closeModal()" class="btn">Cerrar</button>
+</div>
+</div>
+<script>
+const ponderacion = { R:2, C:1, M:2, Co:1, RP:3, UHT:1 };
+const nombres = { R:"Resultados", C:"Contenidos", M:"Metodología", Co:"Conducta", RP:"Proyecto", UHT:"Horas Trabajo" };
+let datos = { P1:{}, P2:{}, P3:{}, P4:{} };
+let actual = "P1";
+function openModal(){ document.getElementById("modal").style.display="flex"; cargarPeriodo(); }
+function closeModal(){ document.getElementById("modal").style.display="none"; }
+function cargarPeriodo(){ actual = document.getElementById("periodoSelect").value; let t="";
+for(let k in ponderacion){ t+=`<tr><td>${nombres[k]}</td><td><input type='number' min='0' max='100' id='${k}' value='${datos[actual][k] || ""}'></td></tr>`; }
+document.getElementById("tablaNotas").innerHTML=t; }
+function guardarNotas(){ for(let k in ponderacion){ datos[actual][k] = parseFloat(document.getElementById(k).value)||0; } closeModal(); }
+function verReporte(){ let html = "<h3>Reporte Final</h3>";
+for(let p in datos){ html+=`<h4>${p}</h4><table><tr><th>Competencia</th><th>Nota</th><th>Ponderada</th></tr>`;
+for(let k in ponderacion){ const n=datos[p][k]||0; const pond=n*(ponderacion[k]); html+=`<tr><td>${nombres[k]}</td><td>${n}</td><td>${pond}</td></tr>`; }
+html+="</table><br>"; }
+document.getElementById("reporte").innerHTML=html; }
+</script>
+</body>
+</html>

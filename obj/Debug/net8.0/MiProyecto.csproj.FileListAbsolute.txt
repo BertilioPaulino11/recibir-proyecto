@@ -12,3 +12,4 @@
 /home/bertilio-paulino/MiProyecto/obj/Debug/net8.0/MiProyecto.pdb
 /home/bertilio-paulino/MiProyecto/obj/Debug/net8.0/MiProyecto.genruntimeconfig.cache
 /home/bertilio-paulino/MiProyecto/obj/Debug/net8.0/ref/MiProyecto.dll
+/home/bertilio-paulino/MiProyecto/obj/Debug/net8.0/MiProyecto.sourcelink.json

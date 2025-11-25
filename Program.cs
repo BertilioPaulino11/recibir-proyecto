@@ -1,54 +1,42 @@
 ﻿using System;
-
-class Animal
+class Persona
 {
-    public string nombre;
-
-    public Animal(string nombre)
-    {
-        this.nombre = nombre;
-    }
-
-    public void HacerSonido()
-    {
-        Console.WriteLine("El animal hace un sonido");
-    }
+private string nombre;
+private int edad;
+public Persona(string nombrePersona, int edadPersona)
+{
+nombre = nombrePersona;
+edad = edadPersona;
 }
-
-class Perro : Animal
-{
-    public Perro(string nombre) : base(nombre)
-    {
-    }
-
-    public new void HacerSonido()
-    {
-        Console.WriteLine("El perro ladra");
-    }
 }
-
-class Gato : Animal
+static void Main(string[] args)
 {
-    public Gato(string nombre) : base(nombre)
-    {
-    }
-
-    public new void HacerSonido()
-    {
-        Console.WriteLine("El gato maulla");
-    }
+Persona persona = new Persona("nombre: berrillo edad:", 45);
+Console.WriteLine(persona.nombre + " " + persona.edad);
 }
-
-class Ruidos
+class Comida
 {
-    static void Main()
-    {
-        Perro miPerro = new Perro("Firulais");
-        Console.Write(miPerro.nombre + ": ");
-        miPerro.HacerSonido();
+private string nombre;
+private int fechaCaducidad;
+public Comida(string nombreComida, int caducidad)
+{
+nombre = nombreComida;
+fechaCaducidad = caducidad;
+}
+static void Main(string[] args)
+{
+Comida comida = new Comida("nombre de comida: bizcocho(bicocho) fecha de
+caducidad:", 09);
+Console.WriteLine(comida.nombre + " " + comida.fechaCaducidad);
+}
+}
+using System;
+class definicion{
+static void Main(){
+Console.WriteLine("Un constructor es un método especial que se ejecuta automáticamente
+al crear un objeto, inicializando sus atributos. No tiene tipo de retorno y suele tener el mismo
 
-        Gato miGato = new Gato("Michi");
-        Console.Write(miGato.nombre + ": ");
-        miGato.HacerSonido();
-    }
+nombre que la clase. Se distingue por su invocación automática, su función de inicialización
+y por no poder ser llamado como un método común.");
+}
 }
